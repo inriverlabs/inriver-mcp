@@ -6,9 +6,7 @@ import {
   MCPConfig,
   MCPName,
   Region,
-  Stack,
-  logger,
-  LogLevel
+  Stack
 } from '../index';
 
 // Mock the mcp-proxy module
